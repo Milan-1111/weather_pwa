@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 
-const apiKey = "cece85c63243b103629bca31ad77f522";
+const apiKey = process.env.REACT_APP_WEATHER_API_KEY;
 
 function Weather() {
   const [city, setCity] = useState("");
