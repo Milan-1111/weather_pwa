@@ -1,0 +1,157 @@
+body{
+font-family: Arial;
+background: linear-gradient(120deg,#89f7fe,#66a6ff);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* main weather card */
+
+.weather{
+background:white;
+padding:35px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+width:350px;
+animation: fadeIn 0.6s ease;
+}
+
+/* heading */
+
+.weather h2{
+margin-bottom:5px;
+}
+
+/* subtitle */
+
+.subtitle{
+font-size:14px;
+color:#555;
+margin-bottom:5px;
+}
+
+/* tip */
+
+.tip{
+font-size:13px;
+color:#777;
+margin-bottom:20px;
+}
+
+/* search row */
+
+.search-row{
+display:flex;
+gap:10px;
+justify-content:center;
+align-items:center;
+margin-bottom:15px;
+flex-wrap:wrap;
+}
+
+/* extra buttons */
+
+.extra-buttons{
+display:flex;
+gap:10px;
+justify-content:center;
+margin-top:10px;
+flex-wrap:wrap;
+}
+
+/* input */
+
+.search-row input{
+width:200px;
+padding:10px;
+border-radius:6px;
+border:1px solid gray;
+}
+
+/* buttons */
+
+button{
+padding:10px 15px;
+background:#0077ff;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:all 0.2s ease;
+}
+
+button:hover{
+background:#005ecc;
+transform:translateY(-2px);
+}
+
+/* result section */
+
+.result{
+margin-top:20px;
+font-size:18px;
+}
+
+/* weather icon animation */
+
+.weather-icon{
+width:120px;
+animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform: translateY(0px);}
+50%{transform: translateY(-10px);}
+100%{transform: translateY(0px);}
+}
+
+/* dynamic backgrounds */
+
+.weather.Clear{
+background: linear-gradient(135deg,#f6d365,#fda085);
+}
+
+.weather.Clouds{
+background: linear-gradient(135deg,#bdc3c7,#2c3e50);
+}
+
+.weather.Rain{
+background: linear-gradient(135deg,#4e54c8,#8f94fb);
+}
+
+.weather.Snow{
+background: linear-gradient(135deg,#e6dada,#274046);
+}
+
+/* loading spinner */
+
+.loader{
+border:6px solid #f3f3f3;
+border-top:6px solid #3498db;
+border-radius:50%;
+width:40px;
+height:40px;
+animation: spin 1s linear infinite;
+margin:20px auto;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* card animation */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
